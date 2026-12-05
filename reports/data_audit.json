@@ -1,0 +1,70 @@
+{
+  "raw_hashes_match": true,
+  "raw": {
+    "rows": 45533,
+    "ids_unique": true,
+    "price_empty_in_source": 8237,
+    "unparsable_numeric_values": 0
+  },
+  "acs": {
+    "tracts": 2498,
+    "education_categories_sum_to_total": true,
+    "income_suppressed_tracts(-666666666)": 42,
+    "income_topcoded_250001_tracts": 16
+  },
+  "processed": {
+    "rows": 37039,
+    "hosts": 17550,
+    "tracts": 2274,
+    "funnel": [
+      {
+        "step": "raw Kaggle listings.csv",
+        "rows": 45533,
+        "dropped": 0
+      },
+      {
+        "step": "price present and > 0",
+        "rows": 37296,
+        "dropped": 8237
+      },
+      {
+        "step": "host id present",
+        "rows": 37296,
+        "dropped": 0
+      },
+      {
+        "step": "inside an LA County 2020 tract",
+        "rows": 37295,
+        "dropped": 1
+      },
+      {
+        "step": "tract ACS income and education present",
+        "rows": 37082,
+        "dropped": 213
+      },
+      {
+        "step": "trim: $10 <= price < $9,999",
+        "rows": 37039,
+        "dropped": 43
+      }
+    ],
+    "identical_listings_same_host (kept; same host so same fold)": 263,
+    "identical_listings_different_host (possible relisting; disclosed)": 29,
+    "entire_home_with_0_bathrooms (kept)": 92,
+    "rows_in_topcoded_income_tracts": 371,
+    "prices_9000_to_9998 (kept; rule fixed before results)": 6,
+    "minimum_nights_over_365": 4,
+    "largest_host_listings": 501,
+    "share_rows_hosts_50plus": 0.081
+  },
+  "split": {
+    "test_hosts": 3510,
+    "test_rows": 6942,
+    "test_row_share": 0.187,
+    "host_overlap_train_test": 0,
+    "host_overlap_across_cv_folds": 0,
+    "mean_log_price_train": 5.125,
+    "mean_log_price_test": 5.116,
+    "largest_host_in_test": false
+  }
+}

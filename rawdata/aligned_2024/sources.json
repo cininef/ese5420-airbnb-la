@@ -1,0 +1,28 @@
+{
+  "airbnb": {
+    "landing_page": "https://www.kaggle.com/datasets/oscarbatiz/los-angeles-airbnb-listings",
+    "download": "https://www.kaggle.com/api/v1/datasets/download/oscarbatiz/los-angeles-airbnb-listings",
+    "snapshot_date_from_source_metadata": "2024-09-04",
+    "license": "CC BY-SA 4.0"
+  },
+  "acs": {
+    "year": 2024,
+    "period": "2020-2024",
+    "b19013_bulk": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b19013.dat",
+    "b15003_bulk": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b15003.dat"
+  },
+  "lapd": {
+    "year": 2024,
+    "license": "CC0",
+    "download_query": "https://data.lacity.org/resource/2nrs-mtv8.csv?%24where=date_occ+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+date_occ+%3C+%272025-01-01T00%3A00%3A00%27&%24select=lat%2Clon%2Ccount%28%2A%29+as+incident_count&%24group=lat%2Clon&%24limit=100000",
+    "status": "Optional only; coverage validation required"
+  },
+  "file_sha256": {
+    "b19013_LA_tracts.json": "0ba7cf759d99b271f9b3340d77d2c060276a8740d82393f0a616302fe3b64903",
+    "kaggle_source_metadata.json": "db56df1604d9a0a04fc3d5d3b68b31779b66fa5265dbd98d7260d97727db00a5",
+    "lapd_2024_coordinate_counts.csv": "c74f463277c0877981720c829c3b7b5ad2f7f52cbfce5cae2f195aace518468f",
+    "listings.csv": "e2446df08fa44ea908a2aca7fa9608bcba564111d2910a4686b3c6000ad0b49e",
+    "airbnb_2024_kaggle.zip": "80d948f1525de4da6ad403c6dbd803f1ecd30c1cc744d30ef52c005799d30683",
+    "b15003_LA_tracts.json": "a38a010c14a237a4710a398646e9b95e9a7b388798ba545024b3328d968d0bb1"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "airbnb_snapshot_date": "2024-09-04",
+  "raw_listings": 45533,
+  "tract_matches": 45532,
+  "analysis_rows": 37039,
+  "analysis_host_groups": 17550,
+  "analysis_tracts": 2274,
+  "acs_reference_year": 2024,
+  "acs_period": "2020-2024",
+  "price_definition": "Treated as nightly rate: median price for minimum_nights>=30 ($135) is close to 1-night minimums ($150), not ~30x. Trimmed to $10 <= price < $9,999.",
+  "funnel": [
+    {
+      "step": "raw Kaggle listings.csv",
+      "rows": 45533,
+      "dropped": 0
+    },
+    {
+      "step": "price present and > 0",
+      "rows": 37296,
+      "dropped": 8237
+    },
+    {
+      "step": "host id present",
+      "rows": 37296,
+      "dropped": 0
+    },
+    {
+      "step": "inside an LA County 2020 tract",
+      "rows": 37295,
+      "dropped": 1
+    },
+    {
+      "step": "tract ACS income and education present",
+      "rows": 37082,
+      "dropped": 213
+    },
+    {
+      "step": "trim: $10 <= price < $9,999",
+      "rows": 37039,
+      "dropped": 43
+    }
+  ],
+  "features": [
+    "property_type",
+    "room_type",
+    "accommodates",
+    "bathrooms",
+    "bedrooms",
+    "beds",
+    "minimum_nights",
+    "latitude",
+    "longitude",
+    "tract_median_household_income",
+    "tract_bachelors_or_higher_pct"
+  ],
+  "unavailable_fields": [
+    "amenities",
+    "quote stay length",
+    "check-in date",
+    "booking lead time"
+  ],
+  "airbnb_source": "https://www.kaggle.com/datasets/oscarbatiz/los-angeles-airbnb-listings",
+  "airbnb_license": "CC BY-SA 4.0",
+  "csv_sha256": "e2446df08fa44ea908a2aca7fa9608bcba564111d2910a4686b3c6000ad0b49e",
+  "output": "processed/aligned_2024/airbnb_acs_2024.csv"
+}
