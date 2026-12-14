@@ -1,0 +1,209 @@
+{
+  "models": {
+    "ridge_no_acs": {
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "ridge__alpha": 10.0
+          },
+          "rmse": 0.4873559503444512
+        },
+        {
+          "fold": 2,
+          "params": {
+            "ridge__alpha": 0.31622776601683794
+          },
+          "rmse": 0.4772277591072113
+        },
+        {
+          "fold": 3,
+          "params": {
+            "ridge__alpha": 3.1622776601683795
+          },
+          "rmse": 0.5212788453704273
+        },
+        {
+          "fold": 4,
+          "params": {
+            "ridge__alpha": 1.0
+          },
+          "rmse": 0.45565296649437104
+        },
+        {
+          "fold": 5,
+          "params": {
+            "ridge__alpha": 1.0
+          },
+          "rmse": 0.4960787538839398
+        }
+      ],
+      "mean": 0.4875188550400802,
+      "se": 0.010803649525899035
+    },
+    "ridge_acs": {
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "ridge__alpha": 10.0
+          },
+          "rmse": 0.4617592024548044
+        },
+        {
+          "fold": 2,
+          "params": {
+            "ridge__alpha": 1.0
+          },
+          "rmse": 0.44750593061755073
+        },
+        {
+          "fold": 3,
+          "params": {
+            "ridge__alpha": 3.1622776601683795
+          },
+          "rmse": 0.49595977996257457
+        },
+        {
+          "fold": 4,
+          "params": {
+            "ridge__alpha": 0.31622776601683794
+          },
+          "rmse": 0.42628022844093644
+        },
+        {
+          "fold": 5,
+          "params": {
+            "ridge__alpha": 1.0
+          },
+          "rmse": 0.4752070985375899
+        }
+      ],
+      "mean": 0.4613424480026912,
+      "se": 0.011856581178179015
+    },
+    "knn_no_acs": {
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4863601606292424
+        },
+        {
+          "fold": 2,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.45797515537524613
+        },
+        {
+          "fold": 3,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "uniform"
+          },
+          "rmse": 0.49407192140321043
+        },
+        {
+          "fold": 4,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4332274389180508
+        },
+        {
+          "fold": 5,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4698314840363365
+        }
+      ],
+      "mean": 0.46829323207241724,
+      "se": 0.010792111717520798
+    },
+    "knn_acs": {
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4701056050673196
+        },
+        {
+          "fold": 2,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "uniform"
+          },
+          "rmse": 0.45218819404936655
+        },
+        {
+          "fold": 3,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "uniform"
+          },
+          "rmse": 0.48388630916104675
+        },
+        {
+          "fold": 4,
+          "params": {
+            "kneighborsregressor__n_neighbors": 40,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4263413715077589
+        },
+        {
+          "fold": 5,
+          "params": {
+            "kneighborsregressor__n_neighbors": 20,
+            "kneighborsregressor__weights": "distance"
+          },
+          "rmse": 0.4629837970958132
+        }
+      ],
+      "mean": 0.459101055376261,
+      "se": 0.009673337431385907
+    }
+  },
+  "pooled": {
+    "ridge_no_acs": 0.48784309671205706,
+    "ridge_acs": 0.46182294177689565,
+    "knn_no_acs": 0.4690390736336505,
+    "knn_acs": 0.4595983000997651,
+    "rf_no_acs": 0.4325954237373513,
+    "rf_acs": 0.4283107942555714
+  },
+  "acs_gain": {
+    "ridge": {
+      "value": 0.02602015493516141,
+      "ci95": [
+        0.022248910103159006,
+        0.03016622736012402
+      ]
+    },
+    "knn": {
+      "value": 0.009440773533885394,
+      "ci95": [
+        0.0037634871673215844,
+        0.015116479109746082
+      ]
+    },
+    "rf": {
+      "value": 0.0042846294817799335,
+      "ci95": [
+        0.0011506107364201157,
+        0.007534038827144143
+      ]
+    }
+  }
+}

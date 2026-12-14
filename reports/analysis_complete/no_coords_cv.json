@@ -1,0 +1,278 @@
+{
+  "models": {
+    "rf_no_acs": {
+      "features": [
+        "accommodates",
+        "bathrooms",
+        "bedrooms",
+        "beds",
+        "log_minimum_nights",
+        "latitude",
+        "longitude"
+      ],
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "randomforestregressor__max_features": 0.5,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.43357200947006197
+        },
+        {
+          "fold": 2,
+          "params": {
+            "randomforestregressor__max_features": 0.5,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.42636594081211265
+        },
+        {
+          "fold": 3,
+          "params": {
+            "randomforestregressor__max_features": 0.5,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.46385458605551205
+        },
+        {
+          "fold": 4,
+          "params": {
+            "randomforestregressor__max_features": 0.5,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4019526113814802
+        },
+        {
+          "fold": 5,
+          "params": {
+            "randomforestregressor__max_features": 0.5,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4356787526857381
+        }
+      ],
+      "mean": 0.432284780080981,
+      "se": 0.009911866058208126,
+      "minutes": 2.5671839992205303,
+      "pooled": 0.4325954237373513,
+      "pooled_ci95": [
+        0.41371318220534253,
+        0.4539344751450129
+      ]
+    },
+    "rf_acs": {
+      "features": [
+        "accommodates",
+        "bathrooms",
+        "bedrooms",
+        "beds",
+        "log_minimum_nights",
+        "latitude",
+        "longitude",
+        "log_tract_income",
+        "tract_bachelors_or_higher_pct"
+      ],
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.42898951769355925
+        },
+        {
+          "fold": 2,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.42209471839604856
+        },
+        {
+          "fold": 3,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.46183101788733083
+        },
+        {
+          "fold": 4,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.39313533207268747
+        },
+        {
+          "fold": 5,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 1
+          },
+          "rmse": 0.4335145914051485
+        }
+      ],
+      "mean": 0.42791303549095494,
+      "se": 0.011014325311382167,
+      "minutes": 3.2772132833798726,
+      "pooled": 0.4283107942555714,
+      "pooled_ci95": [
+        0.40906983431705773,
+        0.450104591457088
+      ]
+    },
+    "rf_acs_no_coords": {
+      "features": [
+        "accommodates",
+        "bathrooms",
+        "bedrooms",
+        "beds",
+        "log_minimum_nights",
+        "log_tract_income",
+        "tract_bachelors_or_higher_pct"
+      ],
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4391978444943865
+        },
+        {
+          "fold": 2,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4363662849028159
+        },
+        {
+          "fold": 3,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4773646342072426
+        },
+        {
+          "fold": 4,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4054120698721796
+        },
+        {
+          "fold": 5,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4456776838544229
+        }
+      ],
+      "mean": 0.44080370346620945,
+      "se": 0.011478881775838425,
+      "minutes": 2.3862844347953795,
+      "pooled": 0.44115433889886924,
+      "pooled_ci95": [
+        0.4217840534938134,
+        0.4635926627345984
+      ]
+    },
+    "rf_no_acs_no_coords": {
+      "features": [
+        "accommodates",
+        "bathrooms",
+        "bedrooms",
+        "beds",
+        "log_minimum_nights"
+      ],
+      "outer_folds": [
+        {
+          "fold": 1,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.48342042724428164
+        },
+        {
+          "fold": 2,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.49748820453081016
+        },
+        {
+          "fold": 3,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.532957062351384
+        },
+        {
+          "fold": 4,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4516867277903846
+        },
+        {
+          "fold": 5,
+          "params": {
+            "randomforestregressor__max_features": 0.3,
+            "randomforestregressor__min_samples_leaf": 5
+          },
+          "rmse": 0.4885149976262709
+        }
+      ],
+      "mean": 0.49081348390862634,
+      "se": 0.013060391398640826,
+      "minutes": 1.3449753840764365,
+      "pooled": 0.4910306834355775,
+      "pooled_ci95": [
+        0.47216221490151805,
+        0.5128424902541543
+      ]
+    }
+  },
+  "paired": {
+    "rf_acs_no_coords_minus_rf_acs": {
+      "value": 0.012843544643297844,
+      "ci95": [
+        0.010577511583985375,
+        0.015116335136033386
+      ]
+    },
+    "rf_acs_no_coords_minus_rf_no_acs": {
+      "value": 0.00855891516151791,
+      "ci95": [
+        0.004565504343554992,
+        0.012644224333377089
+      ]
+    },
+    "rf_no_acs_no_coords_minus_rf_acs_no_coords": {
+      "value": 0.04987634453670825,
+      "ci95": [
+        0.0443696756362325,
+        0.05531258273616459
+      ]
+    },
+    "rf_no_acs_minus_rf_acs": {
+      "value": 0.0042846294817799335,
+      "ci95": [
+        0.0011506107364201157,
+        0.007534038827144143
+      ]
+    }
+  }
+}

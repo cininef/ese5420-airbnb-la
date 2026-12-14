@@ -9,6 +9,7 @@
 !/rawdata/
 !/geodata/
 !/reports/
+!/figures/
 
 scripts/*
 !scripts/common.py
@@ -16,6 +17,7 @@ scripts/*
 !scripts/audit_data.py
 !scripts/baseline_checkpoint.py
 !scripts/analysis_complete.py
+!scripts/paper_figures.py
 
 processed/*
 !processed/aligned_2024/
@@ -33,6 +35,12 @@ rawdata/aligned_2024/*
 
 reports/*
 !reports/data_audit.json
+!reports/baseline_checkpoint/
+reports/baseline_checkpoint/*
+!reports/baseline_checkpoint/results.json
+!reports/analysis_complete/
+reports/analysis_complete/*
+!reports/analysis_complete/*.json
 
 __pycache__/
 .ipynb_checkpoints/
